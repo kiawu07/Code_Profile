@@ -1,10 +1,9 @@
 html{
-    background-color:cadetblue;
+    background-color:rgb(135, 174, 175);
 }
 
 .navbar{
     display: flex;
-    flex-direction: row;
 }
 
 .navbar h1{
@@ -29,4 +28,22 @@ html{
 
 #education article{
     margin-right: 100px;
+    border: 2px black solid;
+    background-color: pink;
+    margin-bottom: 50px;
+}
+
+#education img{
+    width: 250px;
+    height: 200px;
+}
+
+#experience{
+    display: flex;
+}
+
+#experience article{
+    border: 2px black solid;
+    background-color: white;
+    margin-bottom: 50px;
 }
